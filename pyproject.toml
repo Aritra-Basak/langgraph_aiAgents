@@ -1,0 +1,16 @@
+[project]
+name = "langgraph-v1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-google-genai>=2.1.9",
+    "langgraph>=0.6.5",
+    "notebook>=7.4.5",
+    "python-dotenv>=1.1.1",
+    "requests-html>=0.10.0",
+    "yahoo-fin>=0.8.9.1",
+    "yfinance>=0.2.65",
+]
